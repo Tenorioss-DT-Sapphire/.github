@@ -1,6 +1,6 @@
 ### Tenorioss-DT-Sapphire
 
-Repositories for building **LineageOS 23.2 with microG** for the **Xiaomi Redmi Note 13 4G/NFC** (`sapphire` / `sapphiren`, SM6225 / Snapdragon 685).
+Repositories for building **CrDroid 12.12 with microG** for the **Xiaomi Redmi Note 13 4G/NFC** (`sapphire` / `sapphiren`, SM6225 / Snapdragon 685).
 
 Navigation: [Current status](#current-status) · [Device, kernel and vendor](#device-kernel-and-vendor) · [Manifest](#manifest) · [microG and apps](#microg-and-apps) · [Qualcomm and Xiaomi HALs](#qualcomm-and-xiaomi-hals) · [Sepolicy and keys](#sepolicy-and-keys) · [Build](#build)
 
@@ -10,7 +10,7 @@ Navigation: [Current status](#current-status) · [Device, kernel and vendor](#de
 
 | Item | Value |
 |---|---|
-| ROM | LineageOS 23.2 + microG |
+| ROM | CrDroid 12.12 + microG |
 | Device tree | `device_xiaomi_sapphire @ lineage-23.2` |
 | Kernel | `kernel_xiaomi_sapphire @ lineage-23.2` (msm-5.15 GKI) |
 | Rootless kernel | branch `OSS-Kernel` |
@@ -40,7 +40,7 @@ Navigation: [Current status](#current-status) · [Device, kernel and vendor](#de
 
 | Repository | Branch | Description |
 |---|---|---|
-| [local_manifests_sapphire](https://github.com/WF-DT-Sapphire/local_manifests_sapphire) | `sapphire16` | Local manifests for LineageOS 23.2 |
+| [local_manifests_sapphire](https://github.com/WF-DT-Sapphire/local_manifests_sapphire) | `sapphire16` | Local manifests for CrDroid 12.12 |
 | [keys-for-lineage20](https://github.com/WF-DT-Sapphire/keys-for-lineage20) | `main` | Signing keys |
 
 ---
@@ -93,7 +93,7 @@ Brave, Titanium, Gramophone, DAVx5 and Thunderbird prebuilts keep the APK out of
 
 ### Build
 
-- ROM: LineageOS 23.2 + microG
+- ROM: CrDroid 12.12
 - Device: Redmi Note 13 4G/NFC (`sapphire`, `sapphiren`)
 - SoC: SM6225 (Snapdragon 685)
 - Kernel: msm-5.15 GKI, defconfig `vendor/sapphire_defconfig`
