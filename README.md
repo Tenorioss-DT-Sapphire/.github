@@ -1,4 +1,4 @@
-### WF-DT-Sapphire
+### Tenorioss-DT-Sapphire
 
 Repositories for building **LineageOS 23.2 with microG** for the **Xiaomi Redmi Note 13 4G/NFC** (`sapphire` / `sapphiren`, SM6225 / Snapdragon 685).
 
